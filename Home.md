@@ -1,17 +1,17 @@
 Here you find documentation about the following:
 
-# [Overview of TamiFlex](Overview.md) #
+# [Overview of TamiFlex](Overview) #
 
-## [The Booster](Booster.md) ##
+## [The Booster](Booster) ##
 
-## [The Eclipse Plugin](TamiFlexEclipsePlugin.md) ##
+## [The Eclipse Plugin](TamiFlexEclipsePlugin) ##
 
-# [Usage](Usage.md) #
+# [Usage](Usage) #
 
-# [Configuration Files](ConfigurationFile.md) #
+# [Configuration Files](ConfigurationFile) #
 
-# [FAQ](FAQ.md) #
+# [FAQ](FAQ) #
 
-# [DaCapo and Soot](DaCapoAndSoot.md) #
+# [DaCapo and Soot](DaCapoAndSoot) #
 
-# [Infos on the Benchmarks for our ICSE Paper and Technical Report](Benchmarks.md) #
+# [Infos on the Benchmarks for our ICSE Paper and Technical Report](Benchmarks) #
