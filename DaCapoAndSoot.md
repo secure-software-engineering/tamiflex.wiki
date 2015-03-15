@@ -1,6 +1,6 @@
 This page describes how to use TamiFlex to facilitate the static analysis of the DaCapo benchmarks with Soot. Also feel free to use [our scripts](http://tamiflex.googlecode.com/hg/dacapo-scripts/) for this purpose. You can also find many details in our [Technical Report](http://wiki.tamiflex.googlecode.com/hg/docs/tamiflex-tr.pdf).
 
-Soot has special built-in support for TamiFlex. There is no need to use the [Booster](Booster.md) when you are using Soot.
+Soot has special built-in support for TamiFlex. There is no need to use the [Booster](Booster) when you are using Soot.
 
 # Remark #
 

@@ -43,7 +43,7 @@ runs. Users can repeat this process until reaching a fixed point.
 
 The user has now two options to further proceed with the classes gathered by the Play-Out Agent:
   1. use a specialized, TamiFlex-aware static analysis (shown in gray), or
-  1. use the [Booster](Booster.md) in combination with virtually any static-analysis tool for Java bytecode.
+  1. use the [Booster](Booster) in combination with virtually any static-analysis tool for Java bytecode.
 
 #### Option 1: Specialized static analysis ####
 
@@ -53,7 +53,7 @@ Spark for this purpose. Running Soot results in a set of transformed class files
 
 #### Option 2: Booster in combination with any static analysis ####
 
-Alternatively, users can use the [Booster](Booster.md) to "enrich" the program. Boosting will prepare the program for static analysis by "materializing" reflective method calls into normal Java method calls in the program's bytecode. ([More information here.](Booster.md)) This will allow virtually any static analysis tool to treat all recorded method calls just as normal method calls, hence improving the soundness of those analyses.
+Alternatively, users can use the [Booster](Booster) to "enrich" the program. Boosting will prepare the program for static analysis by "materializing" reflective method calls into normal Java method calls in the program's bytecode. ([More information here.](Booster)) This will allow virtually any static analysis tool to treat all recorded method calls just as normal method calls, hence improving the soundness of those analyses.
 
 The Booster is part of TamiFlex since version 1.1.
 

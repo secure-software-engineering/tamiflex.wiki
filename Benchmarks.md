@@ -10,7 +10,7 @@ To produce dynamic call graphs, use our [JVMTI agent](http://code.google.com/p/t
 
 ## Stability of Log Files (Section 6.2 of TR) ##
 
-We provide all 10 iterations of [log files here](http://code.google.com/p/tamiflex/source/browse/?repo=benchmarks#hg/10-iterations). You can reproduce them using the Play-Out Agent (see [Downloads](Downloads.md)).
+We provide all 10 iterations of [log files here](http://code.google.com/p/tamiflex/source/browse/?repo=benchmarks#hg/10-iterations). You can reproduce them using the Play-Out Agent (see [Downloads](Downloads)).
 
 ## Effect of Input Size and Code Coverage (Section 6.3 of TR, Section 4.2 of Conference Paper) ##
 
