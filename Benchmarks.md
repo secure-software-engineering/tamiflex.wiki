@@ -24,5 +24,5 @@ The log files for the interactive programs [can be found here](https://github.co
 
 To measure the performance overhead of the agents, just run the DaCapo benchmarks with both agents.
 To measure the runtime of Soot, just run Soot on the directory produced by the Plaz-Out Agent.
-We provide [scripts](https://github.com/secure-software-engineering/tamiflex.benchmarks/tree/master/dacapo-scripts) that automate these tasks.
+We provide [scripts](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts) that automate these tasks.
 You can find out runtime logs in the [same place as the call-graph results](https://github.com/secure-software-engineering/tamiflex.benchmarks/tree/master/call-graphs) (the `soot.log` files).
