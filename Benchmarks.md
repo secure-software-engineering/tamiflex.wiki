@@ -1,4 +1,4 @@
-This page gives information on our benchmarking results from our [Technical Report (TR)](http://wiki.tamiflex.googlecode.com/hg/docs/tamiflex-tr.pdf) and from our conference submission and provides all tools to reproduce these results.
+This page gives information on our benchmarking results from our [Technical Report (TR)](http://www.bodden.de/pubs/TUD-CS-2010-0066.pdf) and from our conference submission and provides all tools to reproduce these results.
 
 ## Benchmark repository ##
 
