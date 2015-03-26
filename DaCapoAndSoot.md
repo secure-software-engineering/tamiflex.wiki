@@ -1,4 +1,4 @@
-This page describes how to use TamiFlex to facilitate the static analysis of the DaCapo benchmarks with Soot. Also feel free to use [our scripts](http://tamiflex.googlecode.com/hg/dacapo-scripts/) for this purpose. You can also find many details in our [Technical Report](http://www.bodden.de/pubs/TUD-CS-2010-0066.pdf).
+This page describes how to use TamiFlex to facilitate the static analysis of the DaCapo benchmarks with Soot. Also feel free to use [our scripts](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/) for this purpose. You can also find many details in our [Technical Report](http://www.bodden.de/pubs/TUD-CS-2010-0066.pdf).
 
 Soot has special built-in support for TamiFlex. There is no need to use the [Booster](Booster) when you are using Soot.
 
@@ -57,7 +57,7 @@ As you can see, by default, the agent dumps its log file and class files into th
 
 **NOTE:** The Play-Out Agent requires additional heap space. We therefore advise you to provide the JVM with additional space using the `-Xmx` flag.
 
-For your convenience, we provide a [script](http://tamiflex.googlecode.com/hg/dacapo-scripts/dump-all) that allows you to dump class files and reflection traces for all dacapo benchmarks and all input sizes. (You will also need the [settings](http://tamiflex.googlecode.com/hg/dacapo-scripts/settings) script.) Those scripts will only work with TamiFlex versions smaller than 2.0.
+For your convenience, we provide a [script](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/dump-all) that allows you to dump class files and reflection traces for all dacapo benchmarks and all input sizes. (You will also need the [settings](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/settings) script.) Those scripts will only work with TamiFlex versions smaller than 2.0.
 
 ## Step 2: Running Soot ##
 
@@ -127,7 +127,7 @@ avrora  cck  Harness.class  org
 
 (In default mode Soot applies virtually no transformations on the given classes but we could, of course, have enabled some whole-program optimizations at this point.)
 
-Again, for your convenience we provide a [script](http://tamiflex.googlecode.com/hg/dacapo-scripts/process-all) to process all DaCapo benchmarks with Soot. (You will also need the [settings](http://tamiflex.googlecode.com/hg/dacapo-scripts/settings) script.)
+Again, for your convenience we provide a [script](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/process-all) to process all DaCapo benchmarks with Soot. (You will also need the [settings](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/settings) script.)
 
 # 3. Running DaCapo with the transformed class files #
 
@@ -176,4 +176,4 @@ Caused by: java.lang.ClassFormatError: Incompatible magic value 1296125001 in cl
 
 **NOTE:** The Play-In Agent consumes time replacing class files when classes are loaded into the VM. This may cause additional overhead on the first iteration of any DaCapo benchmark. We therefore recommend using the `-n` command-line option to DaCapo to increase the number of iterations and not measure the first one.
 
-For your convenience, we provide a [script](http://tamiflex.googlecode.com/hg/dacapo-scripts/run-all) to run all "sootified" benchmarks, using the Play-in Agent. (You will also need the [settings](http://tamiflex.googlecode.com/hg/dacapo-scripts/settings) script.) These scripts will only work with TamiFlex versions smaller than 2.0.
+For your convenience, we provide a [script](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/run-all) to run all "sootified" benchmarks, using the Play-in Agent. (You will also need the [settings](https://github.com/secure-software-engineering/tamiflex/tree/master/dacapo-scripts/settings) script.) These scripts will only work with TamiFlex versions smaller than 2.0.
