@@ -1,7 +1,3 @@
-[![](http://mac.softpedia.com/base_img/softpedia_clean_award_f.gif)](http://mac.softpedia.com/progClean/TamiFlex-Clean-115409.html)
-
-&lt;wiki:gadget url="http://www.ohloh.net/p/602612/widgets/project\_users\_logo.xml" height="43" border="0"/&gt;
-
 # A small request to our users #
 We would appreciate if you could briefly let us know about how you use TamiFlex.
 [To do so, click here.](https://spreadsheets.google.com/spreadsheet/viewform?formkey=dHdkbVM1ZW5kRHZPZzZ4a2otRUNmZnc6MQ) It will only take a minute. Thanks!
