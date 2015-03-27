@@ -14,7 +14,7 @@ Here we assume that `Main` is the program's main class and that the directory `o
 
 In the future, we plan to simplify the Booster's command line.
 
-The Booster can be given [additional command line options from Soot](http://www.sable.mcgill.ca/soot/tutorial/usage/).
+The Booster can be given [additional command line options from Soot](https://ssebuild.cased.de/nightly/soot/doc/soot_options.htm).
 
 # Code transformation #
 
