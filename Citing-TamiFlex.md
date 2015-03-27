@@ -1,8 +1,6 @@
 ## A note on citations ##
 
-You may use TamiFlex free of charge, according to the [Eclipse Public License](http://www.eclipse.org/legal/epl-v10.html). However, when using TamiFlex for research, we kindly ask that you cite our work on TamiFlex.
-
-Please use the following BibTex code:
+To cite TamiFlex, please use the following BibTex code:
 
 ```
 @InProceedings{bssom10taming,
@@ -20,20 +18,8 @@ Please use the following BibTex code:
 } 
 ```
 
-We hope that you enjoy using TamiFlex.
-
-
----
-
-
 TamiFlex uses technology from [ASM](http://asm.ow2.org/), which is under [this](http://asm.ow2.org/license.html) OS license.
 
 
 ---
 
-
-## We would appreciate if you could briefly let us know about how you use TamiFlex. ##
-### [To do so, click here. It will only take a minute. Thanks!](https://spreadsheets.google.com/spreadsheet/viewform?formkey=dHdkbVM1ZW5kRHZPZzZ4a2otRUNmZnc6MQ) ###
-[Proceed to the downloads page](http://code.google.com/p/tamiflex/downloads/list)
-
----
