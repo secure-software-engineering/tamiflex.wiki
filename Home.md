@@ -10,8 +10,6 @@ Here you find documentation about the following:
 
 ## [Configuration Files](ConfigurationFile) ##
 
-## [FAQ](FAQ) ##
-
 ## [DaCapo and Soot](DaCapoAndSoot) ##
 
 ## [Infos on the Benchmarks for our ICSE Paper and Technical Report](Benchmarks) ##
