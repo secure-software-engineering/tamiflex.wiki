@@ -73,4 +73,4 @@ The Booster is an extension of the Soot bytecode analysis and transformation fra
 
 ### Implementation ###
 
-The Booster is mainly implemented as part of [Soot](http://www.sable.mcgill.ca/soot/) and is maintained with the Soot project ([see here](https://svn.sable.mcgill.ca/soot/soot/trunk/src/soot/jimple/toolkits/reflection/ReflectiveCallsInliner.java)). The Booster binary that you find on our downloads page simply uses a this wrapper class around Soot.
+The Booster is mainly implemented as part of [Soot](http://sable.github.io/soot/) and is maintained with the Soot project ([see here](https://github.com/Sable/soot/blob/master/src/soot/jimple/toolkits/reflection/ReflInliner.java)). The Booster binary that you find on our downloads page simply uses a this wrapper class around Soot.
