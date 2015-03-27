@@ -8,4 +8,4 @@ The Plugin also exports an API to other plugins that allows those plugins to see
 
 Use the regular Eclipse update mechanism, pointing Eclipse to this update site:
 
-`http://wiki.tamiflex.googlecode.com/hg/updatesite/`
+`https://github.com/secure-software-engineering/tamiflex/wiki/updatesite/`
