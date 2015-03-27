@@ -1,8 +1,8 @@
 ### ICSE 2011 Presentation ###
 
-[![](http://wiki.tamiflex.googlecode.com/hg/images/icse-2011-slides.png)](http://wiki.tamiflex.googlecode.com/hg/docs/20110526%20-%20ICSE%20-%20TamiFlex.key)
+[![](http://wiki.tamiflex.googlecode.com/hg/images/icse-2011-slides.png)](https://github.com/secure-software-engineering/tamiflex/wiki/20110526%20-%20ICSE%20-%20TamiFlex.key)
 
-Download out ICSE presentation here as [Keynote](http://wiki.tamiflex.googlecode.com/hg/docs/20110526%20-%20ICSE%20-%20TamiFlex.key) or [PDF](http://wiki.tamiflex.googlecode.com/hg/docs/20110526%20-%20ICSE%20-%20TamiFlex.pdf) file. You may use it under the [Creative Commons “Attribution-ShareAlike” license](http://creativecommons.org/licenses/by-sa/3.0/).
+Download out ICSE presentation here as [Keynote](https://github.com/secure-software-engineering/tamiflex/wiki/20110526%20-%20ICSE%20-%20TamiFlex.key) or [PDF](https://github.com/secure-software-engineering/tamiflex/wiki/20110526%20-%20ICSE%20-%20TamiFlex.pdf) file. You may use it under the [Creative Commons “Attribution-ShareAlike” license](http://creativecommons.org/licenses/by-sa/3.0/).
 
 ![http://i.creativecommons.org/l/by-sa/3.0/88x31.png](http://i.creativecommons.org/l/by-sa/3.0/88x31.png)
 

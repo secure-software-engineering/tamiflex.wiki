@@ -14,7 +14,7 @@ Here we assume that `Main` is the program's main class and that the directory `o
 
 In the future, we plan to simplify the Booster's command line.
 
-The Booster can be given [additional command line options from Soot](http://www.sable.mcgill.ca/soot/tutorial/usage/).
+The Booster can be given [additional command line options from Soot](https://ssebuild.cased.de/nightly/soot/doc/soot_options.htm).
 
 # Code transformation #
 
@@ -73,4 +73,4 @@ The Booster is an extension of the Soot bytecode analysis and transformation fra
 
 ### Implementation ###
 
-The Booster is mainly implemented as part of [Soot](http://www.sable.mcgill.ca/soot/) and is maintained with the Soot project ([see here](https://svn.sable.mcgill.ca/soot/soot/trunk/src/soot/jimple/toolkits/reflection/ReflectiveCallsInliner.java)). The Booster binary that you find on our downloads page simply uses a this wrapper class around Soot.
+The Booster is mainly implemented as part of [Soot](http://sable.github.io/soot/) and is maintained with the Soot project ([see here](https://github.com/Sable/soot/blob/master/src/soot/jimple/toolkits/reflection/ReflInliner.java)). The Booster binary that you find on our downloads page simply uses a this wrapper class around Soot.
